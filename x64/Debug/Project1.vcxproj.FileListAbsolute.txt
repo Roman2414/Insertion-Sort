@@ -1,0 +1,3 @@
+C:\Users\Do_Bronx1\Desktop\Архитектура ПК и АКГ\Курсовая АВС\Project1\x64\Debug\Project1.exe
+C:\Users\Do_Bronx1\Desktop\Алгоритмы и СД\Курсовая Алгоритмы и структуры данных\Project1\x64\Debug\Project1.exe
+C:\Users\Do_Bronx1\Desktop\Алгоритмы и СД\Курсовая Алгоритмы и структуры данных\НАПИСАННАЯ КУРСОВАЯ\x64\Debug\Project1.exe
